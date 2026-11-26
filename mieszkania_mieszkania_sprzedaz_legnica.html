@@ -169,7 +169,7 @@
 				  <div class="6u$ 12u$(small)"><h5>2 pokoje z aneksem</h5></div>
 				</div>
 
-				  <h4 style="text-align: center"><span class="price" data-mieszkanie="A4" style="cursor:pointer; color:white; text-decoration:underline;">329 000 zł</span></h4>
+				  <h4 style="text-align: center">Sprzedane</h4>
 			</div>
 
 	</div>
@@ -217,7 +217,7 @@
 				  <div class="6u$ 12u$(small)"><h5>2 pokoje z aneksem</h5></div>
 				</div>
 
-				  <h4 style="text-align: center"><span class="price" data-mieszkanie="A7" style="cursor:pointer; color:white; text-decoration:underline;">305 000 zł</span></h4>
+				  <h4 style="text-align: center">Sprzedane</h4>
 			</div>
 
 	</div>
@@ -601,7 +601,7 @@
 				  <div class="6u$ 12u$(small)"><h5>3 pokoje z aneksem</h5></div>
 				</div>
 
-				  <h4 style="text-align: center"><span class="price" data-mieszkanie="A31" style="cursor:pointer; color:white; text-decoration:underline;">549 000 zł</span></h4>
+				  <h4 style="text-align: center">Sprzedane</h4>
 			</div>
 
 	</div>
@@ -917,7 +917,7 @@
 								<tr>
 									<td>A.01.KL04</td>
 									<td>2,69 m<sup>2</sup></td>
-									<td><h4 style="text-align: center"><span class="price" data-mieszkanie="A.01.KL04" style="cursor:pointer; color:white;">13 000 zł</span></h4></td>
+									<td>Sprzedane</td>
 								</tr>
 								<tr>
 									<td>A.02.KL01</td>
@@ -970,7 +970,51 @@
 			</div>
 		</div>
 	</div>
-</section>
+</section><div id="price-history-modal" style="display:none; position:fixed; top:0; left:0; width:100vw; height:100vh; background:rgba(0,0,0,0.4); z-index:999;">
+  <div style="background:#aaa; max-width:450px; margin:10% auto; padding:24px; border-radius:8px; position:relative;">
+    <div id="price-history-content"></div>
+    <h4 style="text-align: center"><button onclick="document.getElementById('price-history-modal').style.display='none'" style="margin-top:20px;">Zamknij</button></h4>
+  </div>
+</div>
+
+<script>const priceHistories = {"A.01.KL02":[{"cena":"12 000 zł","cena_m2":"5 376,68 zł/m²","data":"2024-12-01"}],"A.01.KL03":[{"cena":"9 000 zł","cena_m2":"6 923,08 zł/m²","data":"2024-12-01"}],"A.01.KL04":[{"cena":"13 000 zł","cena_m2":"4 833,46 zł/m²","data":"2024-12-01"}],"A.02.KL01":[{"cena":"15 000 zł","cena_m2":"4 601,23 zł/m²","data":"2024-12-01"}],"A.02.KL02":[{"cena":"12 000 zł","cena_m2":"5 376,68 zł/m²","data":"2024-12-01"}],"A.03.KL03":[{"cena":"9 000 zł","cena_m2":"6 923,08 zł/m²","data":"2024-12-01"}],"A14":[{"cena":"318 386 zł","cena_m2":"8 352,87 zł/m²","data":"2024-12-01"},{"cena":"324 000 zł","cena_m2":"8 497,25 zł/m²","data":"2025-02-01"},{"cena":"329 000 zł","cena_m2":"8 628,38 zł/m²","data":"2026-04-15"},{"cena":"329 000 zł","cena_m2":"8 717,54 zł/m²","data":"2026-09-26"}],"A15":[{"cena":"311 622 zł","cena_m2":"8 353,74 zł/m²","data":"2024-12-01"},{"cena":"315 000 zł","cena_m2":"8 440,51 zł/m²","data":"2025-02-01"},{"cena":"322 000 zł","cena_m2":"8 628,08 zł/m²","data":"2026-04-15"},{"cena":"322 000 zł","cena_m2":"8 683,93 zł/m²","data":"2026-09-26"}],"A16":[{"cena":"326 402 zł","cena_m2":"8 353,76 zł/m²","data":"2024-12-01"},{"cena":"330 000 zł","cena_m2":"8 442,06 zł/m²","data":"2025-02-01"},{"cena":"338 000 zł","cena_m2":"8 646,71 zł/m²","data":"2026-04-15"},{"cena":"338 000 zł","cena_m2":"8 629,05 zł/m²","data":"2026-09-26"}],"A17":[{"cena":"297 511 zł","cena_m2":"8 352,72 zł/m²","data":"2024-12-01"},{"cena":"300 000 zł","cena_m2":"8 419,87 zł/m²","data":"2025-02-01"},{"cena":"307 000 zł","cena_m2":"8 616,33 zł/m²","data":"2026-04-15"},{"cena":"307 000 zł","cena_m2":"8 604,26 zł/m²","data":"2026-09-26"}],"A18":[{"cena":"501 725 zł","cena_m2":"7 951,03 zł/m²","data":"2024-12-01"},{"cena":"508 000 zł","cena_m2":"8 049,44 zł/m²","data":"2025-02-01"},{"cena":"519 000 zł","cena_m2":"8 223,74 zł/m²","data":"2026-04-15"},{"cena":"519 000 zł","cena_m2":"8 306,66 zł/m²","data":"2026-09-26"}],"A19":[{"cena":"539 000 zł","cena_m2":"7 927,97 zł/m²","data":"2024-12-01"},{"cena":"547 000 zł","cena_m2":"8 045,30 zł/m²","data":"2025-02-01"},{"cena":"559 000 zł","cena_m2":"8 221,80 zł/m²","data":"2026-04-15"},{"cena":"559 000 zł","cena_m2":"8 283,94 zł/m²","data":"2026-09-26"}],"A24":[{"cena":"311 622 zł","cena_m2":"8 353,74 zł/m²","data":"2024-12-01"},{"cena":"315 000 zł","cena_m2":"8 440,51 zł/m²","data":"2025-02-01"},{"cena":"322 000 zł","cena_m2":"8 628,08 zł/m²","data":"2026-04-15"},{"cena":"322 000 zł","cena_m2":"8 683,93 zł/m²","data":"2026-09-26"}],"A25":[{"cena":"326 402 zł","cena_m2":"8 353,76 zł/m²","data":"2024-12-01"},{"cena":"330 000 zł","cena_m2":"8 442,06 zł/m²","data":"2025-02-01"},{"cena":"338 000 zł","cena_m2":"8 646,71 zł/m²","data":"2026-04-15"},{"cena":"338 000 zł","cena_m2":"8 629,05 zł/m²","data":"2026-09-26"}],"A27":[{"cena":"501 725 zł","cena_m2":"7 951,03 zł/m²","data":"2024-12-01"},{"cena":"508 000 zł","cena_m2":"8 049,44 zł/m²","data":"2025-02-01"},{"cena":"519 000 zł","cena_m2":"8 223,74 zł/m²","data":"2026-04-15"},{"cena":"519 000 zł","cena_m2":"8 306,66 zł/m²","data":"2026-09-26"}],"A3":[{"cena":"318 636 zł","cena_m2":"8 349,82 zł/m²","data":"2024-12-01"},{"cena":"323 000 zł","cena_m2":"8 464,36 zł/m²","data":"2025-02-01"},{"cena":"329 000 zł","cena_m2":"8 621,59 zł/m²","data":"2026-04-15"},{"cena":"329 000 zł","cena_m2":"8 689,91 zł/m²","data":"2026-09-26"}],"A31":[{"cena":"533 286 zł","cena_m2":"7 800,84 zł/m²","data":"2024-12-01"},{"cena":"540 000 zł","cena_m2":"7 898,20 zł/m²","data":"2025-02-01"},{"cena":"549 000 zł","cena_m2":"8 029,84 zł/m²","data":"2026-04-15"},{"cena":"549 000 zł","cena_m2":"8 127,31 zł/m²","data":"2026-09-26"}],"A32":[{"cena":"299 932 zł","cena_m2":"8 346,48 zł/m²","data":"2024-12-01"},{"cena":"303 000 zł","cena_m2":"8 435,41 zł/m²","data":"2025-02-01"},{"cena":"309 000 zł","cena_m2":"8 602,45 zł/m²","data":"2026-04-15"},{"cena":"309 000 zł","cena_m2":"8 721,42 zł/m²","data":"2026-09-26"}],"A33":[{"cena":"347 444 zł","cena_m2":"8 350,89 zł/m²","data":"2024-12-01"},{"cena":"352 000 zł","cena_m2":"8 459,50 zł/m²","data":"2025-02-01"},{"cena":"360 000 zł","cena_m2":"8 651,77 zł/m²","data":"2026-04-15"},{"cena":"360 000 zł","cena_m2":"8 693,55 zł/m²","data":"2026-09-26"}],"A34":[{"cena":"475 649 zł","cena_m2":"7 947,63 zł/m²","data":"2024-12-01"},{"cena":"482 000 zł","cena_m2":"8 056,16 zł/m²","data":"2025-02-01"},{"cena":"494 000 zł","cena_m2":"8 256,73 zł/m²","data":"2026-04-15"},{"cena":"494 000 zł","cena_m2":"8 322,10 zł/m²","data":"2026-09-26"}],"A4":[{"cena":"318 135 zł","cena_m2":"8 350,60 zł/m²","data":"2024-12-01"},{"cena":"323 000 zł","cena_m2":"8 477,69 zł/m²","data":"2025-02-01"},{"cena":"329 000 zł","cena_m2":"8 635,17 zł/m²","data":"2026-04-15"},{"cena":"329 000 zł","cena_m2":"8 724,48 zł/m²","data":"2026-09-26"}],"A6":[{"cena":"326 402 zł","cena_m2":"8 353,76 zł/m²","data":"2024-12-01"},{"cena":"330 000 zł","cena_m2":"8 442,06 zł/m²","data":"2025-02-01"},{"cena":"338 000 zł","cena_m2":"8 646,71 zł/m²","data":"2026-04-15"},{"cena":"338 000 zł","cena_m2":"8 629,05 zł/m²","data":"2026-09-26"}],"A7":[{"cena":"294 254 zł","cena_m2":"8 350,62 zł/m²","data":"2024-12-01"},{"cena":"298 000 zł","cena_m2":"8 456,30 zł/m²","data":"2025-02-01"},{"cena":"305 000 zł","cena_m2":"8 654,94 zł/m²","data":"2026-04-15"},{"cena":"305 000 zł","cena_m2":"8 726,75 zł/m²","data":"2026-09-26"}],"A8":[{"cena":"500 850 zł","cena_m2":"7 947,62 zł/m²","data":"2024-12-01"},{"cena":"507 000 zł","cena_m2":"8 047,62 zł/m²","data":"2025-02-01"},{"cena":"519 000 zł","cena_m2":"8 238,10 zł/m²","data":"2026-04-15"},{"cena":"519 000 zł","cena_m2":"8 321,31 zł/m²","data":"2026-09-26"}],"MP-H13-EV":[{"cena":"35 000 zł","cena_m2":"2 800,00 zł/m²","data":"2024-12-01"}],"MP-H3":[{"cena":"30 000 zł","cena_m2":"2 400,00 zł/m²","data":"2024-12-01"}],"MP-H4":[{"cena":"30 000 zł","cena_m2":"2 400,00 zł/m²","data":"2024-12-01"}],"MP-H7":[{"cena":"30 000 zł","cena_m2":"2 400,00 zł/m²","data":"2024-12-01"}],"MP-H8":[{"cena":"30 000 zł","cena_m2":"2 400,00 zł/m²","data":"2024-12-01"}],"MP-N12":[{"cena":"15 000 zł","cena_m2":"1 200,00 zł/m²","data":"2024-12-01"}],"MP-N13":[{"cena":"15 000 zł","cena_m2":"1 200,00 zł/m²","data":"2024-12-01"}],"MP-N14":[{"cena":"15 000 zł","cena_m2":"1 200,00 zł/m²","data":"2024-12-01"}],"MP-N15":[{"cena":"15 000 zł","cena_m2":"1 200,00 zł/m²","data":"2024-12-01"}],"MP-N16":[{"cena":"15 000 zł","cena_m2":"1 200,00 zł/m²","data":"2024-12-01"}],"MP-N2":[{"cena":"15 000 zł","cena_m2":"1 200,00 zł/m²","data":"2024-12-01"}],"MP-N3":[{"cena":"15 000 zł","cena_m2":"1 200,00 zł/m²","data":"2024-12-01"}],"MP-N4":[{"cena":"15 000 zł","cena_m2":"1 200,00 zł/m²","data":"2024-12-01"}],"MP-N5":[{"cena":"15 000 zł","cena_m2":"1 200,00 zł/m²","data":"2024-12-01"}],"MP-N6":[{"cena":"15 000 zł","cena_m2":"1 200,00 zł/m²","data":"2024-12-01"}],"MP-N7":[{"cena":"15 000 zł","cena_m2":"1 200,00 zł/m²","data":"2024-12-01"}],"MP-N8":[{"cena":"15 000 zł","cena_m2":"1 200,00 zł/m²","data":"2024-12-01"}],"MP-N9":[{"cena":"15 000 zł","cena_m2":"1 200,00 zł/m²","data":"2024-12-01"}]};
+
+document.addEventListener("DOMContentLoaded", function() {
+  const modal = document.getElementById('price-history-modal');
+  const tresc = document.getElementById('price-history-content');
+
+  document.querySelectorAll('.price').forEach(function(el) {
+    el.addEventListener('click', function() {
+      const lokal = el.getAttribute('data-mieszkanie');
+      const historia = priceHistories[lokal];
+      if (!historia || !historia.length) {
+        
+        tresc.innerHTML = "Brak danych o historii ceny dla: " + lokal;
+      } else {
+        let html = `<h3>Historia cen dla: ${lokal}</h3>`;
+        html += `<table style="border-collapse:collapse;"><tr>
+          <th style="border:1px solid #aaa; padding:4px;">Data</th>
+          <th style="border:1px solid #aaa; padding:4px;">Cena</th>
+          <th style="border:1px solid #aaa; padding:4px;">Cena za m²</th>
+        </tr>`;
+        historia.forEach(function(w) {
+          html += `<tr>
+            <td style="border:1px solid #aaa; padding:4px;">${w.data}</td>
+            <td style="border:1px solid #aaa; padding:4px;">${w.cena}</td>
+            <td style="border:1px solid #aaa; padding:4px;">${w.cena_m2}</td>
+          </tr>`;
+        });
+        tresc.innerHTML = html + `</table>`;
+      }
+      modal.style.display = 'block';
+    });
+  });
+
+  modal.addEventListener('click', function(event) {
+    if (event.target === this) this.style.display = 'none';
+  });
+});
+</script>
 
 
 					</div>
